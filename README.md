@@ -1,4 +1,4 @@
-# 🌿 Case EcoViagens: Inteligência de Dados com SQL e Power BI
+# Case EcoViagens: Inteligência de Dados com SQL e Power BI
 
 ## 📖 Sobre o Projeto
 Este repositório contém a resolução de um case de negócio para a **EcoViagens**, uma plataforma focada em turismo sustentável. O objetivo principal foi atuar como Analista de Dados para transformar registros de reservas, operadores e práticas sustentáveis em insights unindo consultas analíticas em SQL a um dashboard interativo no Power BI para auxiliar a tomada de decisão.
@@ -56,7 +56,7 @@ Criação de uma tabela repositório exclusiva (`_Medidas`) para centralizar tod
 * `Qtd Reservas` = `CALCULATE(COUNT(reservas[id_reserva]); FILTER(reservas; NOT(CONTAINSSTRING(reservas[status]; "cancelada"))))`
 * `Ticket Médio Reserva` = `DIVIDE([Receita Total]; [Qtd Reservas]; 0)`
 
-### 7. Visualização e Design UI/UX
+### 7. Visualização dos Dados
 Desenvolvimento do layout focado em escaneabilidade e decisão rápida:
 * **Banners Executivos:** KPIs em destaque no topo com formatação ajustada.
 * **Visuais:** Tabela analítica de performance por operador, gráfico temporal por trimestre e rosca para participação de mercado por tipo de oferta.
